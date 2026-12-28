@@ -1,6 +1,6 @@
 # ALI Charity
 
-> Last updated: 2026-11-22
+> Last updated: 2026-12-28
 
 > ALI Charity publishes official crypto donation addresses, donor-safety guidance, public blockchain records, and humanitarian project information without connecting to your wallet. It never connects a wallet or requests a seed phrase, private key, or transaction signature.
 
@@ -14,6 +14,7 @@
 
 ## Start here
 
+- [ALI Charity | Transparent Crypto Donations With Public Proof](https://minadoai.com/)
 - [Verified answers about ALI Charity](https://minadoai.com/answers.html)
 - [Official donation selector](https://minadoai.com/donate.html)
 - [Donor safety guide](https://minadoai.com/donor-safety.html)
@@ -21,6 +22,25 @@
 - [Transparency and evidence method](https://minadoai.com/transparency.html)
 - [About ALI Charity](https://minadoai.com/about.html)
 - [Evidence-led editorial guides](https://minadoai.com/blog/)
+- [ALI Charity FAQ | Crypto Donation Safety and Public Proof](https://minadoai.com/faq.html)
+- [Crypto Giving Tuesday 2026 | ALI Charity](https://minadoai.com/giving-tuesday.html)
+- [ALI Token | Donor Recognition and Transparency Layer](https://minadoai.com/token.html)
+
+## Guides
+
+- [How to Donate Cryptocurrency in 2026: Complete Step-by-Step Guide](https://minadoai.com/blog/how-to-donate-cryptocurrency-guide-2026.html)
+- [Crypto Donation Platform 2026: Complete Guide to Cryptocurrency Giving](https://minadoai.com/blog/crypto-donation-platform-2026-guide.html)
+- [Blockchain Donation Tracking: How On-Chain Transparency Works](https://minadoai.com/blog/blockchain-donation-tracking-transparency.html)
+
+## Briefings
+
+- [Somalia aid cuts: children vulnerable to hunger | 2026-09-01 | ALI Charity](https://minadoai.com/blog/briefings/2026-09-01-somalia-humanitarian-aid-cuts-leave-millions-of-children-vulnerable-to-h-transparent-giving.html)
+- [Somalia aid cuts: children vulnerable to hunger | 2026-09-08 | ALI Charity](https://minadoai.com/blog/briefings/2026-09-08-somalia-humanitarian-aid-cuts-leave-millions-of-children-vulnerable-to-h-transparent-giving.html)
+- [Trump Jr: Putin ally paid for wedding festivities | 2026-09-15 | ALI Charity](https://minadoai.com/blog/briefings/2026-09-15-donald-trump-jr-and-bettina-trump-say-putin-ally-paid-for-some-wedding-f-transparent-giving.html)
+- [Airlines criticise air traffic control glitch | 2026-09-22 | ALI Charity](https://minadoai.com/blog/briefings/2026-09-22-airlines-criticise-air-traffic-control-as-second-glitch-causes-more-disr-transparent-giving.html)
+- [Are Trump's US government-funded ads illegal? | 2026-09-29 | ALI Charity](https://minadoai.com/blog/briefings/2026-09-29-are-trump-s-us-government-funded-ads-illegal-transparent-giving.html)
+- [Tigray rebels recruiting boys as young as 15 | 2026-10-06 | ALI Charity](https://minadoai.com/blog/briefings/2026-10-06-tigray-rebel-groups-forcibly-recruiting-boys-as-young-as-15-as-fighting--transparent-giving.html)
+- [Nepal flooding disaster: fear remains | 2026-10-13 | ALI Charity](https://minadoai.com/blog/briefings/2026-10-13-amid-heartache-of-nepal-flooding-disaster-fear-remains-transparent-giving.html)
 
 ## Public evidence
 
