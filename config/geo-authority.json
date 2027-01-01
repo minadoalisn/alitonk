@@ -5,7 +5,7 @@
     "description": "A public-evidence-first crypto donation information platform."
   },
   "feed": {
-    "lastModified": "2026-08-27"
+    "lastModified": "2027-01-01"
   },
   "aiSearchCrawlers": [
     "OAI-SearchBot",
@@ -90,19 +90,22 @@
       "path": "/blog/how-to-donate-cryptocurrency-guide-2026.html",
       "lastModified": "2026-11-22",
       "priority": "0.75",
-      "changeFrequency": "monthly"
+      "changeFrequency": "monthly",
+      "feed": true
     },
     {
       "path": "/blog/crypto-donation-platform-2026-guide.html",
       "lastModified": "2026-11-22",
       "priority": "0.75",
-      "changeFrequency": "monthly"
+      "changeFrequency": "monthly",
+      "feed": true
     },
     {
       "path": "/blog/blockchain-donation-tracking-transparency.html",
       "lastModified": "2026-11-22",
       "priority": "0.75",
-      "changeFrequency": "monthly"
+      "changeFrequency": "monthly",
+      "feed": true
     },
     {
       "path": "/contact.html",
