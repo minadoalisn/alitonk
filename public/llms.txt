@@ -1,6 +1,6 @@
 # ALI Charity
 
-> Last updated: 2026-12-28
+> Last updated: 2027-01-02
 
 > ALI Charity publishes official crypto donation addresses, donor-safety guidance, public blockchain records, and humanitarian project information without connecting to your wallet. It never connects a wallet or requests a seed phrase, private key, or transaction signature.
 
@@ -11,6 +11,8 @@
 - [FAQ (JSON)](https://minadoai.com/ai/faq.json)
 - [Services (JSON)](https://minadoai.com/ai/service.json)
 - [Full site index (Markdown)](https://minadoai.com/llms-full.txt)
+- [Homepage (Markdown)](https://minadoai.com/index.md)
+- [FAQ (Markdown)](https://minadoai.com/faq.md)
 
 ## Start here
 
